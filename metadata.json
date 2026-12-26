@@ -1,0 +1,6 @@
+{
+  "name": "DokkhoSetu",
+  "description": "See which skills employers ask for, which ones a programme teaches, and what to do about the gap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
